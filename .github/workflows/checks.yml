@@ -23,7 +23,7 @@ jobs:
       - name: Checkout Branch
         uses: actions/checkout@v7
       - name: Check Spellings
-        uses: streetsidesoftware/cspell-action@v9
+        uses: streetsidesoftware/cspell-action@v10
         with:
           # Target only your Markdown files
           files: "**/*.md"
